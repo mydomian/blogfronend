@@ -1,0 +1,12 @@
+import Login from '@/components/common/Login'
+
+export const metadata = {
+  title: 'Login',
+};
+export default function LoginPage() {
+    return (
+        <>
+            <Login/>      
+        </>
+    )
+}
